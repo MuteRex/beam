@@ -1,10 +1,17 @@
-# Beam
+# Beam: self-hosted game streaming and remote desktop for Linux
 
-A Parsec-style native front-end for self-hosted game streaming: your machines
-appear in a grid, click to connect. Built on the open-source **Sunshine** (host)
-+ **Moonlight** (stream engine) stack. No account, GPL all the way down.
+A Parsec-style app for streaming your own PCs, games or the whole desktop, on
+Linux. Your machines on the local network and on your
+[Tailscale](https://tailscale.com) tailnet appear in a grid; click one to
+connect. Built on the open-source **[Sunshine](https://github.com/LizardByte/Sunshine)**
+(host) + **[Moonlight](https://github.com/moonlight-stream/moonlight-qt)**
+(stream engine) stack. No account, no cloud service, GPL all the way down.
 
 Native GTK4 / libadwaita (Python + PyGObject). Not a web app.
+
+**Status:** a personal project, used daily between two Linux PCs (Ubuntu,
+GNOME on Wayland). Linux only for now. It's a launcher: the streaming itself is
+Moonlight's, so latency and quality are Moonlight and Sunshine's.
 
 ## How it fits together
 
